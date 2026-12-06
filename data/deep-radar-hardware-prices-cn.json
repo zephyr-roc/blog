@@ -336,6 +336,13 @@
           "kind": "当前规格全网比价",
           "merchant": "京东",
           "source": "https://wiki.smzdm.com/p/0yrx3g4/"
+        },
+        {
+          "date": "2026-12-06",
+          "price": 2569,
+          "kind": "采集时公开最低报价",
+          "merchant": "公开比价汇总",
+          "source": "https://wiki.smzdm.com/p/0yrx3g4/"
         }
       ]
     },
