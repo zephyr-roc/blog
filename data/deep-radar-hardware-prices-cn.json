@@ -343,6 +343,13 @@
           "kind": "采集时公开最低报价",
           "merchant": "公开比价汇总",
           "source": "https://wiki.smzdm.com/p/0yrx3g4/"
+        },
+        {
+          "date": "2026-12-13",
+          "price": 2569,
+          "kind": "采集时公开最低报价",
+          "merchant": "公开比价汇总",
+          "source": "https://wiki.smzdm.com/p/0yrx3g4/"
         }
       ]
     },
@@ -866,6 +873,13 @@
           "kind": "当前规格全网比价",
           "merchant": "京东",
           "source": "https://wiki.smzdm.com/p/dn9rp45/"
+        },
+        {
+          "date": "2026-12-13",
+          "price": 1499,
+          "kind": "采集时公开最低报价",
+          "merchant": "公开比价汇总",
+          "source": "https://wiki.smzdm.com/p/dn9rp45/"
         }
       ]
     },
@@ -1199,6 +1213,13 @@
           "price": 3550,
           "kind": "当前规格全网比价",
           "merchant": "京东",
+          "source": "https://wiki.smzdm.com/p/zm98npm/"
+        },
+        {
+          "date": "2026-12-13",
+          "price": 3550,
+          "kind": "采集时公开最低报价",
+          "merchant": "公开比价汇总",
           "source": "https://wiki.smzdm.com/p/zm98npm/"
         }
       ]
