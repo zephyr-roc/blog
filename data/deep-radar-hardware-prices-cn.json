@@ -350,6 +350,13 @@
           "kind": "采集时公开最低报价",
           "merchant": "公开比价汇总",
           "source": "https://wiki.smzdm.com/p/0yrx3g4/"
+        },
+        {
+          "date": "2026-12-20",
+          "price": 2799,
+          "kind": "采集时公开页面价",
+          "merchant": "京东",
+          "source": "https://item.jd.com/product/f1d1LxWTlejbcDa0idbEqw.html"
         }
       ]
     },
@@ -594,6 +601,13 @@
           "kind": "采集时公开最低报价",
           "merchant": "亚马逊中国",
           "source": "https://wiki.smzdm.com/p/yd7jp4o/"
+        },
+        {
+          "date": "2026-12-06",
+          "price": 5299,
+          "kind": "公开市场报价",
+          "merchant": "公开比价汇总",
+          "source": "https://detail.zol.com.cn/vga/s10740_s6263/shanghai/new_pic.html"
         }
       ]
     },
@@ -880,6 +894,20 @@
           "kind": "采集时公开最低报价",
           "merchant": "公开比价汇总",
           "source": "https://wiki.smzdm.com/p/dn9rp45/"
+        },
+        {
+          "date": "2026-12-16",
+          "price": 1429,
+          "kind": "公开促销价",
+          "merchant": "京东",
+          "source": "https://zhekou.manmanbuy.com/DefaultShareDetailedv2.aspx?id=611471970"
+        },
+        {
+          "date": "2026-12-20",
+          "price": 1499,
+          "kind": "采集时公开页面价",
+          "merchant": "京东",
+          "source": "https://item.jd.com/product/HfYBcJdz9tgDyVVeVhlPKQ.html"
         }
       ]
     },
@@ -1465,6 +1493,13 @@
           "kind": "2TB 规格全网比价",
           "merchant": "京东",
           "source": "https://wiki.smzdm.com/p/zm5r4qm/"
+        },
+        {
+          "date": "2026-12-20",
+          "price": 1739,
+          "kind": "采集时公开页面价",
+          "merchant": "京东",
+          "source": "https://item.jd.com/product/NuRf9_t7LbQd9efFVcqrbA.html"
         }
       ]
     }
