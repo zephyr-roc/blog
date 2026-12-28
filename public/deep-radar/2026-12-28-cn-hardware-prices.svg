@@ -1,0 +1,192 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif">
+<rect width="1200" height="720" fill="#ffffff"/>
+<text x="600" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#0f172a">中国大陆 ToC PC 硬件公开价格观察（截至 2026-12-28 UTC+8）</text>
+<text x="600" y="57" text-anchor="middle" font-size="12" fill="#475569">仅标注有明确日期与来源的公开报价事件，不做无依据插值 · 来源：历史 JSON / TrendForce (12-23) / 什么值得买 / CFM</text>
+<text x="233.5" y="96" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">CPU · Ryzen 7 9800X3D (CNY)</text>
+<text x="233.5" y="113" text-anchor="middle" font-size="11" fill="#64748b">12-05 后散片回弹，盒装高位横盘</text>
+<rect x="82" y="122" width="303" height="169" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="82" y1="291.0" x2="385" y2="291.0" stroke="#e2e8f0" stroke-dasharray="3,3" stroke-width="1"/>
+<text x="76" y="295.0" text-anchor="end" font-size="10" fill="#475569">2000</text>
+<line x1="82" y1="250.8" x2="385" y2="250.8" stroke="#e2e8f0" stroke-dasharray="3,3" stroke-width="1"/>
+<text x="76" y="254.8" text-anchor="end" font-size="10" fill="#475569">2250</text>
+<line x1="82" y1="210.5" x2="385" y2="210.5" stroke="#e2e8f0" stroke-dasharray="3,3" stroke-width="1"/>
+<text x="76" y="214.5" text-anchor="end" font-size="10" fill="#475569">2500</text>
+<line x1="82" y1="170.3" x2="385" y2="170.3" stroke="#e2e8f0" stroke-dasharray="3,3" stroke-width="1"/>
+<text x="76" y="174.3" text-anchor="end" font-size="10" fill="#475569">2750</text>
+<line x1="82" y1="130.0" x2="385" y2="130.0" stroke="#e2e8f0" stroke-dasharray="3,3" stroke-width="1"/>
+<text x="76" y="134.0" text-anchor="end" font-size="10" fill="#475569">3000</text>
+<line x1="125.3" y1="291" x2="125.3" y2="295" stroke="#64748b" stroke-width="1"/>
+<text x="125.3" y="305" text-anchor="end" font-size="10" fill="#475569" transform="rotate(-38 125.3 305)">12-05</text>
+<line x1="201.0" y1="291" x2="201.0" y2="295" stroke="#64748b" stroke-width="1"/>
+<text x="201.0" y="305" text-anchor="end" font-size="10" fill="#475569" transform="rotate(-38 201.0 305)">12-12</text>
+<line x1="276.8" y1="291" x2="276.8" y2="295" stroke="#64748b" stroke-width="1"/>
+<text x="276.8" y="305" text-anchor="end" font-size="10" fill="#475569" transform="rotate(-38 276.8 305)">12-19</text>
+<line x1="352.5" y1="291" x2="352.5" y2="295" stroke="#64748b" stroke-width="1"/>
+<text x="352.5" y="305" text-anchor="end" font-size="10" fill="#475569" transform="rotate(-38 352.5 305)">12-26</text>
+<polyline points="125.3,261.5 233.5,242.7 266.0,233.1" fill="none" stroke="#0284c7" stroke-width="2.2"/>
+<circle cx="125.3" cy="261.5" r="4.2" fill="#0284c7" stroke="#ffffff" stroke-width="1.2"/>
+<text x="125.3" y="276.5" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0284c7">¥2,183</text>
+<circle cx="233.5" cy="242.7" r="4.2" fill="#0284c7" stroke="#ffffff" stroke-width="1.2"/>
+<text x="229.5" y="232.7" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0284c7">¥2,300</text>
+<circle cx="266.0" cy="233.1" r="4.2" fill="#0284c7" stroke="#ffffff" stroke-width="1.2"/>
+<text x="266.0" y="248.1" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0284c7">¥2,360</text>
+<polyline points="125.3,211.5 276.8,211.0 287.6,162.4" fill="none" stroke="#0f766e" stroke-width="2.2"/>
+<circle cx="125.3" cy="211.5" r="4.2" fill="#0f766e" stroke="#ffffff" stroke-width="1.2"/>
+<text x="125.3" y="201.5" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0f766e">¥2,494</text>
+<circle cx="276.8" cy="211.0" r="4.2" fill="#0f766e" stroke="#ffffff" stroke-width="1.2"/>
+<text x="276.8" y="201.0" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0f766e">¥2,497</text>
+<circle cx="287.6" cy="162.4" r="4.2" fill="#0f766e" stroke="#ffffff" stroke-width="1.2"/>
+<text x="295.6" y="152.4" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0f766e">¥2,799</text>
+<circle cx="90" cy="134" r="3.5" fill="#0284c7"/>
+<text x="98" y="137" font-size="10" fill="#334155">散片/参考</text>
+<circle cx="151" cy="134" r="3.5" fill="#0f766e"/>
+<text x="159" y="137" font-size="10" fill="#334155">盒装/京东</text>
+<text x="616.5" y="96" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">GPU · RTX 5070 / 同档参考 (CNY)</text>
+<text x="616.5" y="113" text-anchor="middle" font-size="11" fill="#64748b">12-06 后无新采集，N 卡维持高位</text>
+<rect x="465" y="122" width="303" height="169" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="465" y1="291.0" x2="768" y2="291.0" stroke="#e2e8f0" stroke-dasharray="3,3" stroke-width="1"/>
+<text x="459" y="295.0" text-anchor="end" font-size="10" fill="#475569">4500</text>
+<line x1="465" y1="251.7" x2="768" y2="251.7" stroke="#e2e8f0" stroke-dasharray="3,3" stroke-width="1"/>
+<text x="459" y="255.7" text-anchor="end" font-size="10" fill="#475569">5500</text>
+<line x1="465" y1="212.4" x2="768" y2="212.4" stroke="#e2e8f0" stroke-dasharray="3,3" stroke-width="1"/>
+<text x="459" y="216.4" text-anchor="end" font-size="10" fill="#475569">6500</text>
+<line x1="465" y1="173.1" x2="768" y2="173.1" stroke="#e2e8f0" stroke-dasharray="3,3" stroke-width="1"/>
+<text x="459" y="177.1" text-anchor="end" font-size="10" fill="#475569">7500</text>
+<line x1="465" y1="133.8" x2="768" y2="133.8" stroke="#e2e8f0" stroke-dasharray="3,3" stroke-width="1"/>
+<text x="459" y="137.8" text-anchor="end" font-size="10" fill="#475569">8500</text>
+<line x1="508.3" y1="291" x2="508.3" y2="295" stroke="#64748b" stroke-width="1"/>
+<text x="508.3" y="305" text-anchor="end" font-size="10" fill="#475569" transform="rotate(-38 508.3 305)">12-05</text>
+<line x1="584.0" y1="291" x2="584.0" y2="295" stroke="#64748b" stroke-width="1"/>
+<text x="584.0" y="305" text-anchor="end" font-size="10" fill="#475569" transform="rotate(-38 584.0 305)">12-12</text>
+<line x1="659.8" y1="291" x2="659.8" y2="295" stroke="#64748b" stroke-width="1"/>
+<text x="659.8" y="305" text-anchor="end" font-size="10" fill="#475569" transform="rotate(-38 659.8 305)">12-19</text>
+<line x1="735.5" y1="291" x2="735.5" y2="295" stroke="#64748b" stroke-width="1"/>
+<text x="735.5" y="305" text-anchor="end" font-size="10" fill="#475569" transform="rotate(-38 735.5 305)">12-26</text>
+<circle cx="519.1" cy="259.6" r="4.2" fill="#7c3aed" stroke="#ffffff" stroke-width="1.2"/>
+<text x="521.1" y="249.6" text-anchor="middle" font-size="10.5" font-weight="700" fill="#7c3aed">¥5,299</text>
+<circle cx="649.0" cy="153.5" r="4.2" fill="#dc2626" stroke="#ffffff" stroke-width="1.2"/>
+<text x="649.0" y="143.5" text-anchor="middle" font-size="10.5" font-weight="700" fill="#dc2626">¥7,999</text>
+<circle cx="649.0" cy="259.6" r="4.2" fill="#16a34a" stroke="#ffffff" stroke-width="1.2"/>
+<text x="649.0" y="249.6" text-anchor="middle" font-size="10.5" font-weight="700" fill="#16a34a">¥5,299</text>
+<circle cx="473" cy="134" r="3.5" fill="#7c3aed"/>
+<text x="481" y="137" font-size="10" fill="#334155">5070(JSON)</text>
+<circle cx="579" cy="134" r="3.5" fill="#dc2626"/>
+<text x="587" y="137" font-size="10" fill="#334155">5070Ti</text>
+<circle cx="649" cy="134" r="3.5" fill="#16a34a"/>
+<text x="657" y="137" font-size="10" fill="#334155">9070XT</text>
+<text x="999.5" y="96" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">主板 · TUF B850M-PLUS (CNY)</text>
+<text x="999.5" y="113" text-anchor="middle" font-size="11" fill="#64748b">AM5 主板平稳，12-20 维持 1499</text>
+<rect x="848" y="122" width="303" height="169" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="848" y1="291.0" x2="1151" y2="291.0" stroke="#e2e8f0" stroke-dasharray="3,3" stroke-width="1"/>
+<text x="842" y="295.0" text-anchor="end" font-size="10" fill="#475569">500</text>
+<line x1="848" y1="252.0" x2="1151" y2="252.0" stroke="#e2e8f0" stroke-dasharray="3,3" stroke-width="1"/>
+<text x="842" y="256.0" text-anchor="end" font-size="10" fill="#475569">800</text>
+<line x1="848" y1="213.0" x2="1151" y2="213.0" stroke="#e2e8f0" stroke-dasharray="3,3" stroke-width="1"/>
+<text x="842" y="217.0" text-anchor="end" font-size="10" fill="#475569">1100</text>
+<line x1="848" y1="174.0" x2="1151" y2="174.0" stroke="#e2e8f0" stroke-dasharray="3,3" stroke-width="1"/>
+<text x="842" y="178.0" text-anchor="end" font-size="10" fill="#475569">1400</text>
+<line x1="848" y1="135.0" x2="1151" y2="135.0" stroke="#e2e8f0" stroke-dasharray="3,3" stroke-width="1"/>
+<text x="842" y="139.0" text-anchor="end" font-size="10" fill="#475569">1700</text>
+<line x1="891.3" y1="291" x2="891.3" y2="295" stroke="#64748b" stroke-width="1"/>
+<text x="891.3" y="305" text-anchor="end" font-size="10" fill="#475569" transform="rotate(-38 891.3 305)">12-05</text>
+<line x1="967.0" y1="291" x2="967.0" y2="295" stroke="#64748b" stroke-width="1"/>
+<text x="967.0" y="305" text-anchor="end" font-size="10" fill="#475569" transform="rotate(-38 967.0 305)">12-12</text>
+<line x1="1042.8" y1="291" x2="1042.8" y2="295" stroke="#64748b" stroke-width="1"/>
+<text x="1042.8" y="305" text-anchor="end" font-size="10" fill="#475569" transform="rotate(-38 1042.8 305)">12-19</text>
+<line x1="1118.5" y1="291" x2="1118.5" y2="295" stroke="#64748b" stroke-width="1"/>
+<text x="1118.5" y="305" text-anchor="end" font-size="10" fill="#475569" transform="rotate(-38 1118.5 305)">12-26</text>
+<circle cx="1053.6" cy="161.1" r="4.2" fill="#2563eb" stroke="#ffffff" stroke-width="1.2"/>
+<text x="1053.6" y="151.1" text-anchor="middle" font-size="10.5" font-weight="700" fill="#2563eb">¥1,499</text>
+<circle cx="1042.8" cy="256.0" r="4.2" fill="#64748b" stroke="#ffffff" stroke-width="1.2"/>
+<text x="1042.8" y="271.0" text-anchor="middle" font-size="10.5" font-weight="700" fill="#64748b">¥769</text>
+<circle cx="1042.8" cy="200.1" r="4.2" fill="#94a3b8" stroke="#ffffff" stroke-width="1.2"/>
+<text x="1042.8" y="190.1" text-anchor="middle" font-size="10.5" font-weight="700" fill="#94a3b8">¥1,199</text>
+<circle cx="856" cy="134" r="3.5" fill="#2563eb"/>
+<text x="864" y="137" font-size="10" fill="#334155">B850M京东</text>
+<circle cx="935" cy="134" r="3.5" fill="#64748b"/>
+<text x="943" y="137" font-size="10" fill="#334155">B650M区间</text>
+<text x="233.5" y="401" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">DRAM · DDR5 现货与套条 (CNY / USD)</text>
+<text x="233.5" y="418" text-anchor="middle" font-size="11" fill="#64748b">12-23 上游 DDR5 颗粒现货较月初跌 16%</text>
+<rect x="82" y="427" width="303" height="169" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="82" y1="583.0" x2="385" y2="583.0" stroke="#e2e8f0" stroke-dasharray="3,3" stroke-width="1"/>
+<text x="76" y="587.0" text-anchor="end" font-size="10" fill="#475569">2000</text>
+<line x1="82" y1="544.0" x2="385" y2="544.0" stroke="#e2e8f0" stroke-dasharray="3,3" stroke-width="1"/>
+<text x="76" y="548.0" text-anchor="end" font-size="10" fill="#475569">2600</text>
+<line x1="82" y1="505.0" x2="385" y2="505.0" stroke="#e2e8f0" stroke-dasharray="3,3" stroke-width="1"/>
+<text x="76" y="509.0" text-anchor="end" font-size="10" fill="#475569">3200</text>
+<line x1="82" y1="466.0" x2="385" y2="466.0" stroke="#e2e8f0" stroke-dasharray="3,3" stroke-width="1"/>
+<text x="76" y="470.0" text-anchor="end" font-size="10" fill="#475569">3800</text>
+<line x1="82" y1="427.0" x2="385" y2="427.0" stroke="#e2e8f0" stroke-dasharray="3,3" stroke-width="1"/>
+<text x="76" y="431.0" text-anchor="end" font-size="10" fill="#475569">4400</text>
+<line x1="102.0" y1="596" x2="102.0" y2="600" stroke="#64748b" stroke-width="1"/>
+<text x="102.0" y="610" text-anchor="end" font-size="10" fill="#475569" transform="rotate(-38 102.0 610)">09-09</text>
+<line x1="192.2" y1="596" x2="192.2" y2="600" stroke="#64748b" stroke-width="1"/>
+<text x="192.2" y="610" text-anchor="end" font-size="10" fill="#475569" transform="rotate(-38 192.2 610)">10-15</text>
+<line x1="269.8" y1="596" x2="269.8" y2="600" stroke="#64748b" stroke-width="1"/>
+<text x="269.8" y="610" text-anchor="end" font-size="10" fill="#475569" transform="rotate(-38 269.8 610)">11-15</text>
+<line x1="362.5" y1="596" x2="362.5" y2="600" stroke="#64748b" stroke-width="1"/>
+<text x="362.5" y="610" text-anchor="end" font-size="10" fill="#475569" transform="rotate(-38 362.5 610)">12-22</text>
+<circle cx="102.0" cy="459.5" r="4.2" fill="#dc2626" stroke="#ffffff" stroke-width="1.2"/>
+<text x="116.0" y="449.5" text-anchor="middle" font-size="10.5" font-weight="700" fill="#dc2626">¥3,900</text>
+<polyline points="324.9,572.0 352.4,549.9" fill="none" stroke="#ea580c" stroke-width="2.2"/>
+<circle cx="324.9" cy="572.0" r="4.2" fill="#ea580c" stroke="#ffffff" stroke-width="1.2"/>
+<text x="306.9" y="587.0" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ea580c">¥2,169</text>
+<circle cx="352.4" cy="549.9" r="4.2" fill="#ea580c" stroke="#ffffff" stroke-width="1.2"/>
+<text x="338.4" y="539.9" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ea580c">¥2,510</text>
+<circle cx="90" cy="439" r="3.5" fill="#dc2626"/>
+<text x="98" y="442" font-size="10" fill="#334155">Kingston(JSON)</text>
+<circle cx="232" cy="439" r="3.5" fill="#ea580c"/>
+<text x="240" y="442" font-size="10" fill="#334155">主流套条</text>
+<text x="616.5" y="401" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">HDD · IronWolf Pro 8TB (CNY)</text>
+<text x="616.5" y="418" text-anchor="middle" font-size="11" fill="#64748b">12-13 后无新变价事件，高位横盘</text>
+<rect x="465" y="427" width="303" height="169" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="465" y1="596.0" x2="768" y2="596.0" stroke="#e2e8f0" stroke-dasharray="3,3" stroke-width="1"/>
+<text x="459" y="600.0" text-anchor="end" font-size="10" fill="#475569">3100</text>
+<line x1="465" y1="539.7" x2="768" y2="539.7" stroke="#e2e8f0" stroke-dasharray="3,3" stroke-width="1"/>
+<text x="459" y="543.7" text-anchor="end" font-size="10" fill="#475569">3400</text>
+<line x1="465" y1="483.3" x2="768" y2="483.3" stroke="#e2e8f0" stroke-dasharray="3,3" stroke-width="1"/>
+<text x="459" y="487.3" text-anchor="end" font-size="10" fill="#475569">3700</text>
+<line x1="465" y1="427.0" x2="768" y2="427.0" stroke="#e2e8f0" stroke-dasharray="3,3" stroke-width="1"/>
+<text x="459" y="431.0" text-anchor="end" font-size="10" fill="#475569">4000</text>
+<line x1="508.3" y1="596" x2="508.3" y2="600" stroke="#64748b" stroke-width="1"/>
+<text x="508.3" y="610" text-anchor="end" font-size="10" fill="#475569" transform="rotate(-38 508.3 610)">12-05</text>
+<line x1="584.0" y1="596" x2="584.0" y2="600" stroke="#64748b" stroke-width="1"/>
+<text x="584.0" y="610" text-anchor="end" font-size="10" fill="#475569" transform="rotate(-38 584.0 610)">12-12</text>
+<line x1="659.8" y1="596" x2="659.8" y2="600" stroke="#64748b" stroke-width="1"/>
+<text x="659.8" y="610" text-anchor="end" font-size="10" fill="#475569" transform="rotate(-38 659.8 610)">12-19</text>
+<line x1="735.5" y1="596" x2="735.5" y2="600" stroke="#64748b" stroke-width="1"/>
+<text x="735.5" y="610" text-anchor="end" font-size="10" fill="#475569" transform="rotate(-38 735.5 610)">12-26</text>
+<circle cx="594.9" cy="511.5" r="4.2" fill="#475569" stroke="#ffffff" stroke-width="1.2"/>
+<text x="594.9" y="499.5" text-anchor="middle" font-size="10.5" font-weight="700" fill="#475569">¥3,550</text>
+<circle cx="473" cy="439" r="3.5" fill="#475569"/>
+<text x="481" y="442" font-size="10" fill="#334155">公开比价汇总(JSON)</text>
+<text x="999.5" y="401" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">SSD · Ti600 2TB / 1TB 参考 (CNY)</text>
+<text x="999.5" y="418" text-anchor="middle" font-size="11" fill="#64748b">12-21 512Gb TLC 跌 1.48% 至 $9.236</text>
+<rect x="848" y="427" width="303" height="169" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="848" y1="586.6" x2="1151" y2="586.6" stroke="#e2e8f0" stroke-dasharray="3,3" stroke-width="1"/>
+<text x="842" y="590.6" text-anchor="end" font-size="10" fill="#475569">400</text>
+<line x1="848" y1="549.1" x2="1151" y2="549.1" stroke="#e2e8f0" stroke-dasharray="3,3" stroke-width="1"/>
+<text x="842" y="553.1" text-anchor="end" font-size="10" fill="#475569">800</text>
+<line x1="848" y1="511.5" x2="1151" y2="511.5" stroke="#e2e8f0" stroke-dasharray="3,3" stroke-width="1"/>
+<text x="842" y="515.5" text-anchor="end" font-size="10" fill="#475569">1200</text>
+<line x1="848" y1="473.9" x2="1151" y2="473.9" stroke="#e2e8f0" stroke-dasharray="3,3" stroke-width="1"/>
+<text x="842" y="477.9" text-anchor="end" font-size="10" fill="#475569">1600</text>
+<line x1="848" y1="436.4" x2="1151" y2="436.4" stroke="#e2e8f0" stroke-dasharray="3,3" stroke-width="1"/>
+<text x="842" y="440.4" text-anchor="end" font-size="10" fill="#475569">2000</text>
+<line x1="891.3" y1="596" x2="891.3" y2="600" stroke="#64748b" stroke-width="1"/>
+<text x="891.3" y="610" text-anchor="end" font-size="10" fill="#475569" transform="rotate(-38 891.3 610)">12-05</text>
+<line x1="967.0" y1="596" x2="967.0" y2="600" stroke="#64748b" stroke-width="1"/>
+<text x="967.0" y="610" text-anchor="end" font-size="10" fill="#475569" transform="rotate(-38 967.0 610)">12-12</text>
+<line x1="1042.8" y1="596" x2="1042.8" y2="600" stroke="#64748b" stroke-width="1"/>
+<text x="1042.8" y="610" text-anchor="end" font-size="10" fill="#475569" transform="rotate(-38 1042.8 610)">12-19</text>
+<line x1="1118.5" y1="596" x2="1118.5" y2="600" stroke="#64748b" stroke-width="1"/>
+<text x="1118.5" y="610" text-anchor="end" font-size="10" fill="#475569" transform="rotate(-38 1118.5 610)">12-26</text>
+<circle cx="1053.6" cy="460.9" r="4.2" fill="#0891b2" stroke="#ffffff" stroke-width="1.2"/>
+<text x="1053.6" y="450.9" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0891b2">¥1,739</text>
+<circle cx="1010.3" cy="562.8" r="4.2" fill="#14b8a6" stroke="#ffffff" stroke-width="1.2"/>
+<text x="1010.3" y="552.8" text-anchor="middle" font-size="10.5" font-weight="700" fill="#14b8a6">¥654</text>
+<circle cx="856" cy="439" r="3.5" fill="#0891b2"/>
+<text x="864" y="442" font-size="10" fill="#334155">Ti600 2TB</text>
+<circle cx="953" cy="439" r="3.5" fill="#14b8a6"/>
+<text x="961" y="442" font-size="10" fill="#334155">1TB 中值</text>
+</svg>
